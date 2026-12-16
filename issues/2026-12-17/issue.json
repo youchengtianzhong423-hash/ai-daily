@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "category": "動画制作",
+      "title": "Google、BGMを部分ごと直せる音楽AI「Lyria 4」を公開。最長5分",
+      "lead": "Googleが12月15日、音楽を作って直せるAI「Lyria 4」を公開しました。1曲を最長5分まで作れ、曲全体を作り直さなくても、一部の楽器や歌詞、特定の部分だけを差し替えられます。出来上がりが気に入らないとき、また最初から作り直す必要が減る点が違いです。",
+      "background": "Lyriaは、Googleが開発している音楽を作るAIです。文章で「こんな雰囲気の曲」と伝えると、曲を作ってくれます。これまでの音楽AIは、1曲まるごと作って、気に入らなければ最初からやり直すのが基本でした。料理にたとえると、味見をして「ここだけ塩を足したい」と思っても、全部作り直しだったようなものです。Lyria 4は、作る前に曲の設計図（部分ごとの長さ、速さ、使う楽器、歌詞など）を立てるので、あとから一部だけ直せるとGoogleは説明しています。Googleは自社の画像AIにたとえて「音楽版のNano Banana」と紹介しています。",
+      "briefing": [
+        "Google公式ブログ（2026年12月15日付）によると、Lyria 4は音楽制作サービス「Google Flow Music」で、今日から試せます。報道によると、Gemini API、Google AI Studio、Geminiアプリにも順次広がります。",
+        "曲の長さは約45秒から最長5分です。作る前に、部分ごとの構成・速さ・楽器・雰囲気・歌詞を決める設計図を作り、それをもとに曲を作ります。",
+        "録音した音や鼻歌を渡して曲の材料にできます。楽器を入れ替える、歌詞を書き換える、曲の一部だけを直す、といった編集に対応します。歌詞は、英語・スペイン語・フランス語・イタリア語・ポルトガル語・日本語に、メロディーを保ったまま翻訳できます（Music Business Worldwide）。",
+        "Geminiアプリでは、最上位の「Google AI Ultra」の契約者向けの先行提供です。編集機能や広い提供は「今後数か月で」とされています。企業向けのGeminiでは、APIを通じた限定公開です。",
+        "作った曲や直した曲には、AIが作ったと分かる見えない透かし「SynthID」が入ります。料金は公式ブログには書かれていません。報道には、API利用で1回0.10ドル（約15円）という数字もありますが、報道によって書き方が違います。"
+      ],
+      "why": "動画のBGMを作る場面で関係します。たとえば、解説動画の冒頭だけ明るく、本題は落ち着いた曲にしたいとき、曲全体を作り直さずに部分だけ直せるなら、試行錯誤の手間が減るかもしれません。動画の長さに合わせて1〜5分の曲を作れる点も、BGMづくりに向きます。一方で、AIが作った曲を動画で公開するときの権利や、YouTubeでの扱いは、使うサービスの規約を自分で確かめる必要があります。Googleも、苦手なこととして、細かい部分の直しや、一部の言語での歌詞の発音を挙げています。日本語の歌詞の出来は確かめられていません。まず短いBGMで試し、動画に合うかを聞いて決めるのが安全です。",
+      "terms": [
+        "Lyria（リリア）：Googleが開発している、音楽を作って直せるAI。",
+        "Google Flow Music：Googleの、AIで音楽を作るサービス。",
+        "ステム：曲を、ドラム・歌・ギターなど楽器や声ごとに分けた音のこと。",
+        "API：ほかのソフトからサービスの機能を呼び出すための窓口。",
+        "Google AI Studio：開発者がGoogleのAIを試すための画面。",
+        "Google AI Ultra：Googleが出している、AI機能を最も多く使える上位の月額プラン。",
+        "SynthID：Googleが、AIで作った画像や音声に入れる、見えない・聞こえない目印（透かし）。",
+        "Nano Banana：Googleの画像生成・編集AIの愛称。",
+        "報道ベース：公式の発表ではなく、報道機関の記事をもとにした情報であること。"
+      ],
+      "sources": [
+        { "name": "Google「Introducing Lyria 4 in Google Flow Music」（2026-12-15）", "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/" },
+        { "name": "Music Business Worldwide「Google launches Lyria 4…」（2026-12-15）", "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/" }
+      ],
+      "note": "公式ブログには料金・対象プラン・提供国が書かれておらず、それらは報道ベースです。API料金（1回0.10ドル）は情報源により表現が違うため未確認です。YouTube Dream Trackでの提供は、確かめたページ本文では確認できませんでした。日本円は目安です。"
+    },
+    {
+      "category": "動画制作",
+      "title": "Google Vids、AI動画の無料枠を月4本から25本へ。1月31日まで",
+      "lead": "Googleの動画作成サービス「Google Vids」が、AIで動画を作れる無料の回数を、月4本から25本に増やしました。12月16日の発表で、2027年1月31日までの期間限定です。個人のGoogleアカウントでも、会社などのGoogle Workspaceアカウントでも使えます。",
+      "background": "Google Vidsは、Googleが出している、ブラウザで動画を作れるサービスです。スライドを作るような感覚で、文字、写真、音楽を並べて動画にできます。最近はAIが動画の映像や音楽を作る機能も加わりました。ただ、無料では月に4本しか作れませんでした。今回は、年末年始の期間だけ、その枠を約6倍に広げた形です。お試し期間を長くした、と考えると分かりやすいです。",
+      "briefing": [
+        "Google公式ブログ（2026年12月16日付）によると、Google Vidsで「最大25本のAI動画を無料で」作れます。通常は月4本です。",
+        "期間は2027年1月31日までです。何時までか、どの時間帯基準かは、確かめたページには書かれていません。",
+        "対象は、個人のGoogleアカウントと、Google Workspaceのアカウントです。使うAIは、動画が「Omni 2.1 Flash」、音楽が「Lyria 3.5」と書かれています。",
+        "パソコンのブラウザで vids.new を開き、「Create AI videos（AI動画を作る）」を選ぶと始められます。",
+        "動画の長さ、日本を含む国ごとの提供、プランごとの違いは、公式ブログには書かれていません。"
+      ],
+      "why": "ショート動画の素材や、動画に差し込む短い映像、あいさつ動画などをAIで試したい人にとって、お金をかけずに試せる期間が増えた話です。画質や使い勝手を、ほかの動画AIと見比べる材料にもなります。ただし、期間限定で、1月31日を過ぎれば月4本に戻ります。動画の長さや日本での使い方が分からないため、本格的な制作の流れを変える話ではなく、まず試してみる機会が増えた、という程度に受け止めるのがよさそうです。公開する動画に使う場合は、利用規約も確かめてください。",
+      "terms": [
+        "Google Vids：Googleの、ブラウザで動画を作れるサービス。",
+        "Google Workspace：Googleの、会社や学校向けのメールや文書などをまとめたサービス。",
+        "Omni：Googleの動画生成AIの名前。",
+        "Lyria（リリア）：Googleが開発している、音楽を作って直せるAI。",
+        "無料枠：お金を払わずに使える回数や量の上限。"
+      ],
+      "sources": [
+        { "name": "Google「Generate more AI videos in Google Vids through January 31」（2026-12-16）", "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/" },
+        { "name": "The Outpost「Google gives away 25 free AI videos in Vids」（2026-12-16）", "url": "https://theoutpost.ai/news-story/google-is-giving-away-25-free-ai-videos-in-vids-until-the-end-of-january-35279/" }
+      ],
+      "note": "動画の長さ・国ごとの提供・終了の時刻は確かめたページに書かれておらず、未確認です。"
+    }
+  ]
+}
