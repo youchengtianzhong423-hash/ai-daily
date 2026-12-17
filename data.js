@@ -1,5 +1,50 @@
 window.AI_DAILY_ISSUES = [
  {
+  "date": "2026-12-18",
+  "stories": [
+   {
+    "category": "動画制作",
+    "title": "Meta、最長30秒・音つきの動画AI「Muse Video 2」を公開",
+    "lead": "Metaが12月16日、動画を作るAI「Muse Video 2」と画像を作るAI「Muse Image 2」を公開しました。1本で最長30秒の動画を、セリフや音楽、効果音つきで作れます。作った動画をあとから手直しできる点も特徴です。",
+    "background": "Metaは、FacebookやInstagram、WhatsAppを運営している会社です。そのMetaが作っているAIアシスタントが「Muse」で、文章で頼むと画像や動画を作ってくれます。これまでMetaの動画AIは、7月に試験的に見せただけで、広くは使えませんでした。今回は、それが正式に使える形になった、という話です。動画AIは、写真を撮らずに「こんな映像がほしい」と文章で注文するだけで、映像を作ってくれる仕組みです。注文の仕方で出来上がりが変わるので、料理の注文に近いと考えると分かりやすいです。",
+    "briefing": [
+     "Metaは12月16日、Muse Video 2とMuse Image 2を発表しました。MetaのスーパーインテリジェンスラボというチームがMuse Video 2とMuse Image 2を開発したと、TechCrunchが報じています。",
+     "Muse Video 2は、文章や写真、スケッチから動画を作ります。1本の長さは4〜30秒で、セリフ・音楽・効果音がつきます。縦長（9:16）から横長（21:9）まで6種類の画面の形を選べます（VentureBeat）。",
+     "参考として、画像は最大20枚、動画は5本、音声は5つまで渡せます。登場人物や場所を、場面が変わっても同じ見た目に保つ使い方ができる、とされています。作った動画に「パーティー帽子を足す」などの手直しも頼めます（TechCrunch）。",
+     "開発者向けの料金は1秒あたり0.08ドル（約12円）で、30秒なら2.40ドル（約360円）です。出力は720pと書かれています（VentureBeat）。一般向けアプリの料金は、確かめたページに書かれていません。",
+     "VentureBeatによると、動画AIの人気投票サイト「Arena」で、12月16日時点の文章から動画の部門の1位です。点数は1,595点で、2位のGoogleのモデル（1,539点）を上回ります。これは投票にもとづく順位で、実際の使いやすさとは別です。"
+    ],
+    "why": "ショート動画の素材や、解説動画に差し込む短い映像づくりに関係します。セリフと効果音まで一緒に作れるので、音をあとから足す手間が減るかもしれません。参考画像で人物の見た目をそろえられるなら、シリーズものの動画にも使いやすくなります。一方で、画質は720pで、今の編集ソフトの標準的な画質（1080p）には届かず、使う場面は限られそうです。作った動画にはAI製だと分かる見えない透かし「Content Seal」が入ります。公開する動画で使うときは、利用規約も自分で確かめてください。今のところ日本での使い方や料金は確かめられていないため、すぐに制作の流れを変える話ではなく、乗り換えの候補が1つ増えた、と受け止めるのがよさそうです。",
+    "terms": [
+     "Muse（ミューズ）：Metaが出している、文章で頼むと画像や動画を作ってくれるAIアシスタント。",
+     "Arena（アリーナ）：AIが作った動画や文章を、人が見比べて投票し、順位をつけるサイト。人気投票に近い。",
+     "720p：動画の細かさの目安。1080pより粗い。数字が大きいほど映像がきれい。",
+     "アスペクト比：画面の横と縦の比率。9:16はスマホの縦画面、21:9は横にとても長い映画のような画面。",
+     "API：ほかのソフトからサービスの機能を呼び出すための窓口。",
+     "Content Seal：Metaが、AIで作った画像や動画に入れる、見えない目印（透かし）。",
+     "報道ベース：公式の発表ではなく、報道機関の記事をもとにした情報であること。"
+    ],
+    "sources": [
+     {
+      "name": "TechCrunch「Meta's Muse can now make images and videos…」（2026-12-16）",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop"
+     },
+     {
+      "name": "VentureBeat「Meta's Muse Video 2 overtakes Google…」（2026-12-16）",
+      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40"
+     },
+     {
+      "name": "Engadget「Muse can now create and edit longer videos」（2026-12-16）",
+      "url": "https://engadget.com/2348799/muse-can-now-create-and-edit-longer-videos"
+     }
+    ],
+    "note": "Metaの公式発表は開いて確かめておらず、内容は報道ベースです。一般向けアプリの料金・提供国・日本での使い方は未確認です。日本円は目安です。",
+    "image": null,
+    "no": 1
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "stories": [
    {
