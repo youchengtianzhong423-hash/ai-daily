@@ -1,5 +1,74 @@
 window.AI_DAILY_ISSUES = [
  {
+  "date": "2027-01-01",
+  "stories": [
+   {
+    "category": "AI全般",
+    "title": "Google、Gemini 4の2モデルのコードが盗まれたと公表",
+    "lead": "Googleは、社内のテスト用環境に何者かが入り、AI「Gemini 4」の2つのモデル（HydrogenとCarbon）のコードをコピーしたと公表しました。AIの会社が、自社モデルの中身を盗まれたと認める、めずらしい出来事です。AIの本体データ（重み）まで盗まれたかどうかは、公表されていません。報道ベースの話です。",
+    "background": "Geminiは、Googleが作っている文章・画像・動画などを扱うAIの名前です。AIは、動かすための「プログラムのコード」と、学習で身につけた腕前にあたる「重み」というデータでできています。レシピ（コード）と、長年かけて育てた味（重み）に分けて考えると分かりやすいでしょう。レシピだけでは同じ味を再現しにくく、味まで盗まれると、同じ料理を安全装置なしで作られるおそれがあります。今回はレシピにあたるコードの話で、味にあたる重みが盗まれたかは分かっていません。",
+    "briefing": [
+     "報道サイトThe Decoderによると、攻撃者は12月24日と25日に、従業員の認証情報にある弱点を使って、Googleの独立したクラウドのテスト環境に入りました。The Decoderは12月29日に報じ、12月30日に続報を出しています。",
+     "盗まれたのは、Gemini 4 HydrogenとGemini 4 Carbonの各版のコードです。Googleは「コード」とだけ述べ、重みが含まれるかは明らかにしていません。",
+     "Googleは、モデルが改ざんされた形跡も、社員の関与も見つかっていないと説明しています。利用者のデータ・学習データ・未公開を含む他のモデルに、攻撃者が触れた形跡もないとのことです。製品は通常どおり動いており、捜査機関と協力しているとされます。",
+     "親会社のAlphabetは、この件を米証券取引委員会（SEC）への提出書類で「重大（material）」と表現したと報じられています。英紙Financial Timesによれば、FBIが調べています。",
+     "なお、AnthropicのCEOダリオ・アモデイ氏は12月31日、Xで、自社への侵入は防げたと述べました。ただし「運も大きい」とも述べ、1月にセキュリティを最優先にすると約束しています。これはThe Decoderの記事にもとづきます。"
+    ],
+    "why": "今すぐの影響は小さい話です。Geminiの文字起こしや台本づくり、画像づくりが、これで使えなくなるわけではなく、Googleも製品は通常どおり動いていると説明しています。利用者のデータに触れた形跡もないとされています。ただし、動画づくりでGeminiなどのAIに、公開前の台本や取引先の資料を入れている人にとっては、「AIの会社の守りが破られることもある」という事実は頭に入れておく価値があります。公開前の素材や契約の文書は、必要以上にAIへ入れない、入れるなら保存の条件を確かめる、といった基本が大切になります。",
+    "terms": [
+     "モデル：AIの頭脳にあたる部分。文章や画像を作る力のもと。",
+     "重み：AIが学習で身につけた「腕前」にあたる巨大なデータ。これがあると、同じAIを自分のコンピューターで動かせる。",
+     "認証情報：IDやパスワードなど、本人だと確かめるための情報。",
+     "SEC：アメリカの証券取引委員会。上場企業が、投資家に影響する出来事を報告する先。",
+     "報道ベース：公式発表ではなく、報道機関の記事にもとづいて書いているという意味。"
+    ],
+    "sources": [
+     {
+      "name": "The Decoder「Alphabet calls the Gemini code theft material but won't say whether model weights were stolen too」",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+     },
+     {
+      "name": "The Decoder「Anthropic fends off hackers as CEO Dario Amodei pledges to make security its 'top priority'」（2026-12-31）",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+     }
+    ],
+    "note": "Googleの公式発表は開けず、The Decoderの記事（Financial Timesなどの引用を含む）にもとづきます。SEC提出書類の文面、FBIの捜査、重みの被害の有無は、確かめていません。アモデイ氏のXの投稿も、記事を通じた確認です。",
+    "image": null,
+    "no": 1
+   },
+   {
+    "category": "AI全般",
+    "title": "SpaceX、Claudeの答えでGrokを学習させたと米紙が報道",
+    "lead": "ニューヨーク・タイムズが、SpaceXがAnthropicのAI「Claude」の答えを使って、自社のAI「Grok」を学習させていたと報じました。Anthropicの利用規約では禁止されている使い方です。報道は匿名の関係者の証言と社内メモにもとづき、両社の公式な反応は確認できていません。",
+    "background": "AIの学習には、お手本になる大量の文章が要ります。他社のAIの答えをお手本にして自分のAIを育てることを「蒸留」と呼びます。人気店の料理を食べ歩いて、味を真似たレシピを作るようなものです。多くのAI会社は、これを利用規約で禁じています。SpaceXは、イーロン・マスク氏の会社で、AIのxAI（Grokの開発元）とも関係が深く、今回の記事ではSpaceXの名前で書かれています。",
+    "briefing": [
+     "The Decoderは12月30日付で、ニューヨーク・タイムズの報道を伝えました。同紙は、現役・元の社員10人以上への取材と、社内メモを根拠にしています。",
+     "報道によると、SpaceXのチームは1年以上、Grokの答えとClaudeの答えを見比べ、ときにはClaudeの答えを学習データに使いました。",
+     "Anthropicがアクセスを止めたあとは、個人のアカウントや、外部の仲介業者を使ったとも報じられています。",
+     "Anthropicの幹部が苦情を伝えると、SpaceXはアクセスを切り、数百人が関わった学習の計画を止めました。数日後、Teslaの社員や一部のSpaceXの技術者は再び使えるようになりましたが、Grokの学習チームは締め出されたままです。Anthropicは、SpaceXの使い方を監査できるようになったとされます。",
+     "Anthropicは、マスク氏のデータセンターの計算力に、月30億ドルを払う見込みだと記事にあります。1ドル150円なら約4,500億円ですが、これは換算の例で、為替によって変わります。"
+    ],
+    "why": "今すぐの影響は小さい話です。動画づくりで使うClaudeやGrokの機能が、これで変わるわけではありません。ただ、AIの答えを別のAIの学習に使うことが、規約違反の争いになっているという点は、知っておく価値があります。台本づくりなどでAIの答えを大量に集めて使う場合、各サービスの利用規約で「AIの学習に使ってよいか」が決まっています。自分が作るのが動画だけであっても、規約を読む習慣をつけておくと安心です。",
+    "terms": [
+     "Grok：イーロン・マスク氏の関連会社が作っているAIチャットの名前。",
+     "Claude：Anthropicが作っているAIの名前。",
+     "蒸留：他のAIの答えをお手本にして、自分のAIを学習させること。",
+     "利用規約：サービスを使うときの決まりごと。",
+     "学習データ：AIが腕前を身につけるために読み込む、大量の文章や画像。"
+    ],
+    "sources": [
+     {
+      "name": "The Decoder「Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers」（2026-12-30）",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+     }
+    ],
+    "note": "ニューヨーク・タイムズの原文は確認していません。The Decoderの記事を通じた内容で、匿名の関係者にもとづく報道です。SpaceXとAnthropicの公式な反応は、記事に書かれていません。月30億ドルの意味と為替の換算は、記事の記載と例示にとどまります。",
+    "image": null,
+    "no": 2
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "stories": [
    {
